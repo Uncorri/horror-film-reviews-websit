@@ -1,5 +1,8 @@
-<img width="1832" height="988" alt="image" src="https://github.com/user-attachments/assets/aa547de4-a016-47be-8741-643978c18fbb" /># Вебсайт критичних оглядів фільмів жахів
-<img width="736" height="957" alt="image" src="https://github.com/user-attachments/assets/d503eb8c-2e5c-4d56-9afa-30809f516783" />
+# Вебсайт критичних оглядів фільмів жахів
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d503eb8c-2e5c-4d56-9afa-30809f516783" alt="image" width="368" height="479">
+</p>
 
 Вебзастосунок, розроблений на базі Laravel, призначений для каталогізації, пошуку, перегляду та рецензування фільмів жахів. Система підтримує користувацькі акаунти, редагування профілю, багатокритеріальне оцінювання рецензій, фільтрацію каталогу та адміністративне керування контентом.
 
